@@ -1,0 +1,81 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+header {
+  background: linear-gradient(to right, #74b9ff, #0984e3);
+  color: white;
+}
+
+header h1 span {
+  color: #ffeaa7;
+}
+
+/* Navbar general */
+.navbar {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* Logo responsive */
+.navbar-brand img {
+  height: 60px;
+  /* altura base */
+  width: auto;
+  /* mantiene proporción */
+  transition: height 0.3s;
+}
+
+/* Aumenta un poco en pantallas grandes */
+@media (min-width: 992px) {
+  .navbar-brand img {
+    height: 100px;
+  }
+}
+
+#projects {
+  scroll-margin-top: 50px;
+  /* debe coincidir con la altura aproximada del navbar */
+}
+
+#about {
+  scroll-margin-top: 50px;
+  /* debe coincidir con la altura aproximada del navbar */
+}
+
+.about-container {
+  max-width: 100%;
+}
+
+@media (min-width: 992px) {
+
+  /* pantallas grandes */
+  .about-container {
+    max-width: 1700px;
+    /* ajusta a lo que quieras */
+  }
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-bar {
+  height: 6px;
+  border-radius: 4px;
+  background: #0d6efd;
+  width: 0;
+  /* se calcula con JS */
+  transition: width 0.6s ease;
+}
+
+.card img {
+  object-fit: cover;
+  height: 200px;
+}
